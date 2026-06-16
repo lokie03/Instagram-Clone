@@ -1,0 +1,139 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "username": "s_a_n__j_a_y",
+      "image": "src/assets/f1.jpg",
+      "profile": "src/assets/f1.jpg",
+      "caption": "twin tower 🔥",
+      "likes": 99,
+      "comments": {
+        "user": " all the best for your trip"
+      }
+    },
+    {
+      "id": "2",
+      "username": "sindhukavi",
+      "image": "src/assets/f1.jpg",
+      "profile": "src/assets/f2.jpg",
+      "caption": "enemys 🍝",
+      "likes": 99,
+      "comments": {
+        "user": "nicee"
+      }
+    },
+    {
+      "id": "3",
+      "username": "rahxl_kn",
+      "image": "src/assets/f1.jpg",
+      "profile": "src/assets/f1.jpg",
+      "caption": "college days 😎",
+      "likes": 99,
+      "comments": {
+        "user": "miss those days"
+      }
+    },
+    {
+      "id": "4",
+      "username": "loki_4_yu",
+      "profile": "src/assets/f1.jpg",
+      "image": "src/assets/f2.jpg",
+      "caption": "Beautiful days🏔️",
+      "likes": 99,
+      "comments": {
+        "user": "miss those days"
+      }
+    }
+  ],
+  "profile": {
+    "username": "lokiee",
+    "image": "/assets/loki.jpg",
+    "caption": "Leg day 🔥",
+    "likes": 90,
+    "createdAt": "2026-03-22T08:45:00Z",
+    "comments": "nicee",
+    "pic3": "/assets/pic3.jpgk"
+  },
+  "suggestions": [
+    {
+      "id": "1",
+      "username": "harish",
+      "image": "src/assets/f1.jpg"
+    },
+    {
+      "id": "2",
+      "username": "b_k_03",
+      "image": "src/assets/f1.jpg"
+    },
+    {
+      "id": "3",
+      "username": "gokul",
+      "image": "src/assets/f1.jpg"
+    },
+    {
+      "id": "4",
+      "username": "l_aa_l",
+      "image": "src/assets/f1.jpg"
+    },
+    {
+      "id": "5",
+      "username": "kamal",
+      "image": "src/assets/f1.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "username": "loki_4_yu",
+        "profile": "src/assets/f1.jpg"
+      },
+      "image": "/src/assets/f1.jpg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "username": "sindhukavi",
+        "profile": "src/assets/f1.jpg"
+      },
+      "image": "/src/assets/f1.jpg"
+    },
+    {
+      "id": "3",
+      "user": {
+        "username": "s_a_n_j_a_y",
+        "profile": "src/assets/f1.jpg"
+      },
+      "image": "/src/assets/f1.jpg"
+    },
+    {
+      "id": "4",
+      "user": {
+        "username": "rahxl_kn",
+        "profile": "src/assets/f1.jpg"
+      },
+      "image": "/src/assets/f1.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "1",
+      "username": "s_a_n_j_a_y",
+      "profile": "/assets/f1.jpg"
+    },
+    {
+      "id": "3",
+      "username": "harish",
+      "image": "/assets/f1.jpg"
+    },
+    {
+      "id": "R6oXBrN_YO4",
+      "username": "bhuvi"
+    },
+    {
+      "id": "oT5vyPpwF80",
+      "username": "harish"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
